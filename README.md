@@ -87,6 +87,10 @@ over https (see Deploy).
 | Detector: ESC-50 cats (different recordings) called "likely cat" | 60% |
 | Detector: dogs / human sounds wrongly called "likely cat" | 0% / 4% |
 
+These are the API model's scores. The one-page proposal quotes the live demo's model
+(`meowmemo-web-20261026-1907`, retrained for the browser), which scores slightly higher; its numbers are in
+`browser/reports/MODEL_CARD.md`.
+
 The trained model is included in `api/model/`, so you can skip step 2 unless you want to retrain.
 
 ## Integrity rules the code follows

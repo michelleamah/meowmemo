@@ -1,0 +1,20 @@
+# Dependencies and builds
+node_modules/
+.next/
+out/
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets (download them; see README)
+data/
+
+# Local settings and secrets
+.env
+.env.local
+.env*.local
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
